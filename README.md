@@ -12,7 +12,9 @@ I build command-line tools and personal software projects, with a focus on backe
 
 [![Python, C, Go, Linux, Git and Docker](https://skillicons.dev/icons?i=py,c,go,linux,git,docker&theme=dark)](https://skillicons.dev)
 
-Currently learning: `FastAPI` · `PostgreSQL` · `pytest`
+Testing: `pytest`
+
+Currently learning: `FastAPI` · `PostgreSQL`
 
 ## Selected projects
 
